@@ -6,3 +6,7 @@ settings are stored in the browser on the current device; they do not sync
 between devices or apps. Hints require an internet connection.
 
 https://trminahan.github.io/Vocaddulary/
+
+support for this site 
+
+https://trminahan.github.io/Vocaddulary-Support/
